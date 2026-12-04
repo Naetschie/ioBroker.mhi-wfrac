@@ -35,6 +35,8 @@ Thank you very much for your work - It really helped me a lot.
 - (Diet1976) Fix: no unhandled rejection when a state of an unregistered device is written
 - (Diet1976) Fix: an error while writing ioBroker states no longer marks the device offline
 - (Diet1976) Fix: requests to one device are sent one after another (the module handles only one connection)
+- (blues-sechseck) Ride out the module's hourly WiFi reassociation: a device is only reported offline after three failed polls in a row, and the error is logged once rather than on every poll
+- (blues-sechseck) Add a setting for how many failed polls a device tolerates before it is reported offline
 
 ### 2.3.0 (2026-07-07)
 - (copilot) Adapter requires node.js >= 22 now
